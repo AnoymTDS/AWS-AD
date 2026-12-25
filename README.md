@@ -1,8 +1,8 @@
 # LabCorp — Enterprise IT Lab
 
-**Built by Oluwatobiloba (Tobi) Opikhara, London**
+**Built by Oluwatobiloba (Tobi) Opikhara, Croydon, London**
 
-A hands-on enterprise IT environment I designed, built and operated to bridge the gap between independent hardware repair and corporate IT support. Rather than studying each tool in isolation, I wired cloud networking, Active Directory, security monitoring, ITIL service desk practice and asset management into one working environment — then hardened the integrations instead of taking insecure shortcuts.
+A hands-on enterprise IT environment I designed, built and operated to build corporate IT support skills end to end. Rather than studying each tool in isolation, I wired cloud networking, Active Directory, security monitoring, ITIL service desk practice and asset management into one working environment — then hardened the integrations instead of taking insecure shortcuts.
 
 > This is a personal lab, not production. Screenshots are redacted (instance IDs, IP addresses, serial numbers and account identifiers removed). Scope and limitations are stated honestly at the end.
 
@@ -118,4 +118,4 @@ The integration I am most proud of, because the easy fix was the wrong one:
 
 ## About me
 
-I'm Tobi Opikhara, based in London, targeting entry-level IT support / 1st line service desk roles, with junior SOC as a secondary direction. My background combines independent IT hardware repair (MacBook and Windows laptop component replacement, upgrades, custom PC builds and fault diagnostics) with customer-facing service experience — and this lab is how I built the enterprise side: identity, ticketing, asset management and security operations, wired together and verified.
+I'm Tobi Opikhara, based in Croydon, London, targeting entry-level IT support / 1st line service desk roles within reasonable travel, preferably 9am–5pm or morning shifts, with junior SOC as a secondary direction. My background combines 1st line service desk experience at Workspace Group — high-volume ServiceNow tickets, mostly password resets and network issues — with customer-facing service experience at ASDA. This lab is how I built the enterprise side: identity, ticketing, asset management and security operations, wired together and verified.
